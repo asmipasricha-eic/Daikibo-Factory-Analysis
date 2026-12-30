@@ -22,3 +22,6 @@ This project helped me understand industrial telemetry data, compare machine dow
 
 ## Acknowledgement
 Completed as a learning project using Tableau Public.
+## Dashboard Preview
+
+![Daikibo Factory Analysis Dashboard](dashboard%20preview%20png.png)
